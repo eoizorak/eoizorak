@@ -58,11 +58,6 @@
 <div align="center">
   
   <img src="https://raw.githubusercontent.com/eoizorak/eoizorak/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
-  
-  <br><br>
-
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=eoizorak&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eoizorak&layout=compact&theme=dracula&hide_border=true"/>
 </div>
 
 <br><br>
